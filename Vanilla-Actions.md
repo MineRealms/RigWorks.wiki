@@ -1,6 +1,6 @@
 # 原版动作
 
-<p align="center"><a href="Vanilla-Actions.en.md">English</a> · <a href="Vanilla-Actions.md">中文</a></p>
+<p align="center"><a href="Vanilla-Actions.en">English</a> · <a href="Vanilla-Actions">中文</a></p>
 
 RigWorks 读取真实玩家状态并调用原版 `PlayerModel` 的姿态采样。Minecraft 保留移动、碰撞、物品使用与伤害权限，这些策略只改变渲染出来的角色。
 

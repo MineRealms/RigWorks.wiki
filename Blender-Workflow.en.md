@@ -1,6 +1,6 @@
 # Blender Workflow
 
-<p align="center"><a href="Blender-Workflow.md">中文</a> · <a href="Blender-Workflow.en.md">English</a></p>
+<p align="center"><a href="Blender-Workflow">中文</a> · <a href="Blender-Workflow.en">English</a></p>
 
 The model supplies a deformable body, animation supplies poses, RigWorks selects and combines poses from player state, and AssimpLoader evaluates and renders them. An FBX does not need to ship every Minecraft action to become a playable character.
 
@@ -71,4 +71,4 @@ Profile, enable flag and performance choices are stored under `[character]` in t
 
 PMX/VMD parsing, SDEF/QDEF, UV/material/flip/impulse morph semantics and arbitrary cross-rig retargeting are not obtained automatically by this workflow. The supported path is LBS skinning, imported vertex morphs and bone/combination morphs, imported skeletal animation, and basic PBR input.
 
-Continue with [Rig Calibration](Rig-Calibration.en.md), [Animation](Animation.en.md) and [Vanilla Actions](Vanilla-Actions.en.md).
+Continue with [Rig Calibration](Rig-Calibration.en), [Animation](Animation.en) and [Vanilla Actions](Vanilla-Actions.en).

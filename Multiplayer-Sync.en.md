@@ -1,6 +1,6 @@
 # Multiplayer Sync
 
-<p align="center"><a href="Multiplayer-Sync.md">中文</a> · <a href="Multiplayer-Sync.en.md">English</a></p>
+<p align="center"><a href="Multiplayer-Sync">中文</a> · <a href="Multiplayer-Sync.en">English</a></p>
 
 RigWorks distributes character configuration and dedicated action packages through the optional `rigworks:appearance` v2 channel. The protocol transfers configuration only — no FBX or textures.
 
@@ -37,7 +37,7 @@ The model hash identifies only the model source file and does not prove external
 
 ## Dedicated JSON and action packages
 
-Author files live in `kubejs/rigworks/<avatar>/`, formatted as described in [Scripting](Scripting.en.md). They are independent of KubeJS global `client_scripts`:
+Author files live in `kubejs/rigworks/<avatar>/`, formatted as described in [Scripting](Scripting.en). They are independent of KubeJS global `client_scripts`:
 
 ```text
 manifest.json

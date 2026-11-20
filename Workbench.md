@@ -1,6 +1,6 @@
 # 工作台与排查
 
-<p align="center"><a href="Workbench.en.md">English</a> · <a href="Workbench.md">中文</a></p>
+<p align="center"><a href="Workbench.en">English</a> · <a href="Workbench">中文</a></p>
 
 ## 统一工作台
 
@@ -100,7 +100,7 @@ profile、启用开关与性能选择保存在客户端 TOML 的 `[character]` �
 
 ## 参考
 
-- [快速开始](Getting-Started.md)
-- [角色包](Avatar-Packages.md)
-- [多人同步](Multiplayer-Sync.md)
-- [脚本](Scripting.md)
+- [快速开始](Getting-Started)
+- [角色包](Avatar-Packages)
+- [多人同步](Multiplayer-Sync)
+- [脚本](Scripting)

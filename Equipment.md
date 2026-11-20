@@ -1,6 +1,6 @@
 # 装备
 
-<p align="center"><a href="Equipment.en.md">English</a> · <a href="Equipment.md">中文</a></p>
+<p align="center"><a href="Equipment.en">English</a> · <a href="Equipment">中文</a></p>
 
 ## equipment.json
 

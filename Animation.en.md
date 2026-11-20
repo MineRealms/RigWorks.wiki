@@ -1,6 +1,6 @@
 # Animation
 
-<p align="center"><a href="Animation.md">中文</a> · <a href="Animation.en.md">English</a></p>
+<p align="center"><a href="Animation">中文</a> · <a href="Animation.en">English</a></p>
 
 ## What happens in a frame
 

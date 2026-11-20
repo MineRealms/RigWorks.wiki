@@ -1,6 +1,6 @@
 # 快速开始
 
-<p align="center"><a href="Getting-Started.en.md">English</a> · <a href="Getting-Started.md">中文</a></p>
+<p align="center"><a href="Getting-Started.en">English</a> · <a href="Getting-Started">中文</a></p>
 
 ## 安装
 
@@ -37,7 +37,7 @@ KubeJS / Rhino / Architectury 只用于可选脚本，内建原版动作不要�
 
 ## 装备校准
 
-手持物位置不对时，通过 `[RigWorks] Equipment > Calibrate held items` 或 `Ctrl+H` 进入世界装备变换工作台，左右手分别校准，详见[装备](Equipment.md)。
+手持物位置不对时，通过 `[RigWorks] Equipment > Calibrate held items` 或 `Ctrl+H` 进入世界装备变换工作台，左右手分别校准，详见[装备](Equipment)。
 
 ## 专用脚本目录
 

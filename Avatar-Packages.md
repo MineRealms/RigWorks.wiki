@@ -1,6 +1,6 @@
 # 角色包
 
-<p align="center"><a href="Avatar-Packages.en.md">English</a> · <a href="Avatar-Packages.md">中文</a></p>
+<p align="center"><a href="Avatar-Packages.en">English</a> · <a href="Avatar-Packages">中文</a></p>
 
 RigWorks 导入角色后，在 AssimpLoader 的同一工作台里编辑模型覆盖配置。FBX、网格与贴图仍是源资产；变换、节点、材质、挂点、角色参数与动作脚本作为可独立导入的覆盖数据保存。导出不改写 FBX。
 
@@ -82,4 +82,4 @@ assets/example/models/character/avatar/
 
 上传与「显示他人角色」由客户端开关控制，服务器还需要安装 RigWorks。服务端按玩家 UUID 保存配置版本并分发角色配置与脚本包，不分发 FBX 或贴图。接收端使用按玩家分隔的校验缓存与运行环境，不把远端脚本放入本地作者目录，也不写入 `client_scripts`。两个玩家即使使用完全相同的模型文件，也有独立的拥有者身份与活动配置。
 
-详见[多人同步](Multiplayer-Sync.md)。
+详见[多人同步](Multiplayer-Sync)。

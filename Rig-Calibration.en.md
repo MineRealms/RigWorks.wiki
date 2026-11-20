@@ -1,6 +1,6 @@
 # Rig Calibration
 
-<p align="center"><a href="Rig-Calibration.md">中文</a> · <a href="Rig-Calibration.en.md">English</a></p>
+<p align="center"><a href="Rig-Calibration">中文</a> · <a href="Rig-Calibration.en">English</a></p>
 
 Correct bone names are not calibration. An FBX A-pose is not Minecraft's arms-down neutral pose, and a high-heeled foot axis cannot reuse flat-shoe parameters.
 

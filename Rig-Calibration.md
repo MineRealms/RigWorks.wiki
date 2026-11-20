@@ -1,6 +1,6 @@
 # 骨架校准
 
-<p align="center"><a href="Rig-Calibration.en.md">English</a> · <a href="Rig-Calibration.md">中文</a></p>
+<p align="center"><a href="Rig-Calibration.en">English</a> · <a href="Rig-Calibration">中文</a></p>
 
 骨骼名称正确不等于已经校准。FBX 的 A Pose 不是 Minecraft 的自然下垂中立姿态，高跟鞋的脚轴也不能直接套平底鞋参数。
 

@@ -1,6 +1,6 @@
 # 手部接触 IK
 
-<p align="center"><a href="Hand-Contacts.en.md">English</a> · <a href="Hand-Contacts.md">中文</a></p>
+<p align="center"><a href="Hand-Contacts.en">English</a> · <a href="Hand-Contacts">中文</a></p>
 
 AssimpLoader 提供受约束的解析式两骨求解器。RigWorks 每个客户端 tick 选择一个物品接触，从传入姿态读取主手的物品显示帧，然后求解另一条手臂。求解器内不运行 JavaScript，主手也不会被强行移动到够不到的目标上。
 

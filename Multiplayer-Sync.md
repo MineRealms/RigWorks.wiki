@@ -1,6 +1,6 @@
 # 多人同步
 
-<p align="center"><a href="Multiplayer-Sync.en.md">English</a> · <a href="Multiplayer-Sync.md">中文</a></p>
+<p align="center"><a href="Multiplayer-Sync.en">English</a> · <a href="Multiplayer-Sync">中文</a></p>
 
 RigWorks 把角色配置与专用动作包通过可选的 `rigworks:appearance` v2 通道分发。协议只传配置，不传 FBX 或贴图。
 
@@ -37,7 +37,7 @@ RigWorks 把角色配置与专用动作包通过可选的 `rigworks:appearance` 
 
 ## 专用 JSON 与动作脚本包
 
-作者文件位于 `kubejs/rigworks/<avatar>/`，格式见[脚本](Scripting.md)。它独立于 KubeJS 全局 `client_scripts`：
+作者文件位于 `kubejs/rigworks/<avatar>/`，格式见[脚本](Scripting)。它独立于 KubeJS 全局 `client_scripts`：
 
 ```text
 manifest.json

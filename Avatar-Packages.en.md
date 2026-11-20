@@ -1,6 +1,6 @@
 # Avatar Packages
 
-<p align="center"><a href="Avatar-Packages.md">中文</a> · <a href="Avatar-Packages.en.md">English</a></p>
+<p align="center"><a href="Avatar-Packages">中文</a> · <a href="Avatar-Packages.en">English</a></p>
 
 After importing a character, RigWorks edits model override configuration inside AssimpLoader's same workbench. FBX, meshes and textures remain source assets; transforms, nodes, materials, sockets, character parameters and action scripts are saved as independently importable overrides. Export never rewrites the FBX.
 
@@ -82,4 +82,4 @@ These are the mod's built-in default templates, not source files rewritten by ev
 
 Upload and "display other characters" are client switches, and the server also needs RigWorks. The server stores configuration revisions per player UUID and distributes character configuration and script packages — never FBX or textures. Recipients use per-player validated caches and runtimes; remote scripts are not written into local author folders and never installed into `client_scripts`. Two players using identical model files still have independent owner identities and active configurations.
 
-See [Multiplayer Sync](Multiplayer-Sync.en.md) for details.
+See [Multiplayer Sync](Multiplayer-Sync.en) for details.

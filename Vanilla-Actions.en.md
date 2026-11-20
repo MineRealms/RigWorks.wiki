@@ -1,6 +1,6 @@
 # Vanilla Actions
 
-<p align="center"><a href="Vanilla-Actions.md">中文</a> · <a href="Vanilla-Actions.en.md">English</a></p>
+<p align="center"><a href="Vanilla-Actions">中文</a> · <a href="Vanilla-Actions.en">English</a></p>
 
 RigWorks reads real player state and calls the original `PlayerModel` pose sampler. Minecraft keeps movement, collision, item use and damage authority; these policies only change the rendered character.
 

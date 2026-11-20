@@ -1,6 +1,6 @@
 # 动画系统
 
-<p align="center"><a href="Animation.en.md">English</a> · <a href="Animation.md">中文</a></p>
+<p align="center"><a href="Animation.en">English</a> · <a href="Animation">中文</a></p>
 
 ## 一帧经历什么
 

@@ -1,6 +1,6 @@
 # Blender 工作流
 
-<p align="center"><a href="Blender-Workflow.en.md">English</a> · <a href="Blender-Workflow.md">中文</a></p>
+<p align="center"><a href="Blender-Workflow.en">English</a> · <a href="Blender-Workflow">中文</a></p>
 
 模型提供可变形的身体，动画提供姿态，RigWorks 根据玩家状态选择和组合姿态，AssimpLoader 负责底层求值与渲染。一个 FBX 不需要自带全部 Minecraft 动作才能成为可活动的玩家模型。
 
@@ -71,4 +71,4 @@ profile、启用开关与性能选择保存在客户端 TOML 的 `[character]` �
 
 PMX/VMD 解析、SDEF/QDEF、UV/材质/翻转/冲量 Morph 语义，以及任意跨骨架重定向，都不由这套 Blender 工作流自动获得。支持的路径是 LBS 蒙皮、导入顶点 Morph 与骨骼/组合 Morph、导入骨骼动画，以及基础 PBR 输入。
 
-进一步阅读：[骨架校准](Rig-Calibration.md)、[动画系统](Animation.md)、[原版动作](Vanilla-Actions.md)。
+进一步阅读：[骨架校准](Rig-Calibration)、[动画系统](Animation)、[原版动作](Vanilla-Actions)。

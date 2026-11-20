@@ -1,6 +1,6 @@
 # Workbench and Troubleshooting
 
-<p align="center"><a href="Workbench.md">中文</a> · <a href="Workbench.en.md">English</a></p>
+<p align="center"><a href="Workbench">中文</a> · <a href="Workbench.en">English</a></p>
 
 ## Unified workbench
 
@@ -100,7 +100,7 @@ A report that never launched a client cannot claim the player action loop is com
 
 ## Reference
 
-- [Getting Started](Getting-Started.en.md)
-- [Avatar Packages](Avatar-Packages.en.md)
-- [Multiplayer Sync](Multiplayer-Sync.en.md)
-- [Scripting](Scripting.en.md)
+- [Getting Started](Getting-Started.en)
+- [Avatar Packages](Avatar-Packages.en)
+- [Multiplayer Sync](Multiplayer-Sync.en)
+- [Scripting](Scripting.en)

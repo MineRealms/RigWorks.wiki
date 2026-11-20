@@ -1,6 +1,6 @@
 # Getting Started
 
-<p align="center"><a href="Getting-Started.md">中文</a> · <a href="Getting-Started.en.md">English</a></p>
+<p align="center"><a href="Getting-Started">中文</a> · <a href="Getting-Started.en">English</a></p>
 
 ## Installing
 
@@ -37,7 +37,7 @@ The workbench edits the configuration layer and never writes back to the source 
 
 ## Equipment calibration
 
-When held items sit wrong, use `[RigWorks] Equipment > Calibrate held items` or press `Ctrl+H` to enter the in-world equipment transform workbench and calibrate each hand separately. See [Equipment](Equipment.en.md).
+When held items sit wrong, use `[RigWorks] Equipment > Calibrate held items` or press `Ctrl+H` to enter the in-world equipment transform workbench and calibrate each hand separately. See [Equipment](Equipment.en).
 
 ## Dedicated script folder
 

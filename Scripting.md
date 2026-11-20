@@ -1,6 +1,6 @@
 # 脚本
 
-<p align="center"><a href="Scripting.en.md">English</a> · <a href="Scripting.md">中文</a></p>
+<p align="center"><a href="Scripting.en">English</a> · <a href="Scripting">中文</a></p>
 
 KubeJS 负责表达「什么时候播放、影响多少、目标在哪里」，不需要用 JS 重新实现蒙皮。Java 每个 tick 推进动画、IK、物理、蒙皮与渲染一次，脚本回调在姿态求值之前执行一次，不会在骨骼、顶点、物理子步或渲染循环里运行。
 
@@ -56,9 +56,9 @@ Java Map 用 `.get('field')` 读取，比较数值前用 `Number(...)`，判断�
 | --- | --- |
 | `frame.ikChains()`、`ik(name, enabled)`、`ikTarget(name,x,y,z)`、`ikStatus(name)` | 角色 solver JSON 先定义命名链；目标为模型空间 |
 | `model.processorDefinition(...)` + `processorTarget(...)` | 脚本自有 CCD 链；按真实骨架创建一次 |
-| `frame.contacts()`、`contact(id, mainHand)`、`contactWeight(w)`、`noContact()` | 装备定义有 grips 规则且启用接触策略，见[手部接触](Hand-Contacts.md) |
+| `frame.contacts()`、`contact(id, mainHand)`、`contactWeight(w)`、`noContact()` | 装备定义有 grips 规则且启用接触策略，见[手部接触](Hand-Contacts) |
 | `frame.morphs()`、`morph(name,weight)` | solver 定义中已存在命名 Morph |
-| `frame.motions()`、`motion(name,loop)`、`seekMotion(seconds)`、`pauseMotion(bool)` | 已安装 solver motion 定义，见[动画系统](Animation.md) |
+| `frame.motions()`、`motion(name,loop)`、`seekMotion(seconds)`、`pauseMotion(bool)` | 已安装 solver motion 定义，见[动画系统](Animation) |
 | `frame.physics()`、`physicsBodies()`、`body(id)`、`impulse(...)`、`torqueImpulse(...)` | 已有 physics 定义与运行中的视觉物理服务 |
 | `frame.ragdoll(bool)`、`automaticRagdoll()` | 临时视觉布娃娃覆盖与恢复自动策略 |
 

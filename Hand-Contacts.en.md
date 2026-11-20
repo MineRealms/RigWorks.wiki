@@ -1,6 +1,6 @@
 # Hand Contacts
 
-<p align="center"><a href="Hand-Contacts.md">中文</a> · <a href="Hand-Contacts.en.md">English</a></p>
+<p align="center"><a href="Hand-Contacts">中文</a> · <a href="Hand-Contacts.en">English</a></p>
 
 AssimpLoader provides a constrained analytic two-bone solver. RigWorks selects one item contact per client tick, reads the primary hand's item display frame from the incoming pose, and solves the opposite arm. No JavaScript runs inside the solver, and the primary arm is not dragged to an unreachable contact.
 

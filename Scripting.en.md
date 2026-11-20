@@ -1,6 +1,6 @@
 # Scripting
 
-<p align="center"><a href="Scripting.md">中文</a> · <a href="Scripting.en.md">English</a></p>
+<p align="center"><a href="Scripting">中文</a> · <a href="Scripting.en">English</a></p>
 
 KubeJS is for expressing "when to play, how much influence, where the target is" — it never reimplements skinning. Java advances animation, IK, physics, skinning and rendering once per tick; script callbacks run once per character tick before pose evaluation and never inside a bone, vertex, physics substep or render loop.
 
@@ -56,9 +56,9 @@ Read Java Maps with `.get('field')`, coerce numbers with `Number(...)` and compa
 | --- | --- |
 | `frame.ikChains()`, `ik(name, enabled)`, `ikTarget(name,x,y,z)`, `ikStatus(name)` | the character solver JSON must define the named chain first; targets are model-space |
 | `model.processorDefinition(...)` + `processorTarget(...)` | your own CCD chain; create it once for the real skeleton |
-| `frame.contacts()`, `contact(id, mainHand)`, `contactWeight(w)`, `noContact()` | the equipment definition has grip rules and the contact policy is enabled — see [Hand Contacts](Hand-Contacts.en.md) |
+| `frame.contacts()`, `contact(id, mainHand)`, `contactWeight(w)`, `noContact()` | the equipment definition has grip rules and the contact policy is enabled — see [Hand Contacts](Hand-Contacts.en) |
 | `frame.morphs()`, `morph(name,weight)` | the named morph already exists in the solver definition |
-| `frame.motions()`, `motion(name,loop)`, `seekMotion(seconds)`, `pauseMotion(bool)` | an installed solver motion definition — see [Animation](Animation.en.md) |
+| `frame.motions()`, `motion(name,loop)`, `seekMotion(seconds)`, `pauseMotion(bool)` | an installed solver motion definition — see [Animation](Animation.en) |
 | `frame.physics()`, `physicsBodies()`, `body(id)`, `impulse(...)`, `torqueImpulse(...)` | a physics definition and a running visual physics service |
 | `frame.ragdoll(bool)`, `automaticRagdoll()` | temporary visual ragdoll override and restoring the automatic policy |
 
